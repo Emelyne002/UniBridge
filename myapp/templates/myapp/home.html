@@ -1,0 +1,514 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UniBridge | Connecting University Communities</title>
+
+    <link rel="stylesheet" href="{% static 'myapp/css/style.css' %}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+        <div class="nav-container">
+
+            <a href="#home" class="logo">
+                <span class="logo-icon">U</span>
+                <span>UniBridge</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+
+                <a href="#home" class="nav-link active">Home</a>
+
+                <a href="#about" class="nav-link">About Us</a>
+
+                <a href="#announcements" class="nav-link">
+                    Announcements
+                </a>
+
+                <a href="#messages" class="nav-link">
+                    Messages
+                </a>
+
+                <div class="nav-auth">
+                    <a href="/login/" class="login-btn">Login</a>
+                    <a href="#register" class="register-btn">Register</a>
+                </div>
+
+            </nav>
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-container">
+
+                <div class="hero-content">
+
+                    <span class="hero-label">
+                        <span class="status-dot"></span>
+                        Your University, Connected
+                    </span>
+
+                    <h1>
+                        Connecting Your
+                        <span>University Community.</span>
+                    </h1>
+
+                    <p>
+                        UniBridge brings students, lecturers and university
+                        administration together in one platform. Stay informed,
+                        communicate easily and never miss important university
+                        updates.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#register" class="primary-btn">
+                            Get Started
+                            <span>→</span>
+                        </a>
+
+                        <a href="#about" class="secondary-btn">
+                            Discover UniBridge
+                        </a>
+                    </div>
+
+                    <div class="hero-trust">
+                        <div class="trust-icon">✓</div>
+                        <span>One platform. Better communication.</span>
+                    </div>
+
+                </div>
+
+
+                <!-- HERO DASHBOARD ILLUSTRATION -->
+                <div class="hero-visual">
+
+                    <div class="visual-circle circle-one"></div>
+                    <div class="visual-circle circle-two"></div>
+
+                    <div class="dashboard-card">
+
+                        <div class="dashboard-header">
+                            <div>
+                                <small>UNIBRIDGE PLATFORM</small>
+                                <h3>Welcome Back!</h3>
+                            </div>
+
+                            <div class="dashboard-avatar">U</div>
+                        </div>
+
+                        <div class="dashboard-welcome">
+                            <h4>University Updates</h4>
+                            <p>Everything important, in one place.</p>
+                        </div>
+
+                        <div class="dashboard-item">
+                            <div class="item-icon announcement-icon">A</div>
+                            <div class="item-details">
+                                <strong>Announcements</strong>
+                                <small>Stay updated with university news</small>
+                            </div>
+                            <span class="item-arrow">→</span>
+                        </div>
+
+                        <div class="dashboard-item">
+                            <div class="item-icon message-icon">M</div>
+                            <div class="item-details">
+                                <strong>Messages</strong>
+                                <small>Connect with your lecturers</small>
+                            </div>
+                            <span class="item-arrow">→</span>
+                        </div>
+
+                        <div class="dashboard-item">
+                            <div class="item-icon student-icon">S</div>
+                            <div class="item-details">
+                                <strong>Student Community</strong>
+                                <small>Stay connected with your university</small>
+                            </div>
+                            <span class="item-arrow">→</span>
+                        </div>
+
+                        <div class="dashboard-footer">
+                            <span class="online-dot"></span>
+                            Your university community awaits you.
+                        </div>
+
+                    </div>
+
+                    <div class="floating-card">
+                        <span class="floating-icon">✉</span>
+                        <div>
+                            <strong>Stay Connected</strong>
+                            <small>Communication made easier</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PLATFORM HIGHLIGHTS -->
+        <section class="highlights">
+
+            <div class="highlight-container">
+
+                <div class="highlight-item">
+                    <div class="highlight-icon blue">01</div>
+                    <div>
+                        <h3>Stay Informed</h3>
+                        <p>Access important university announcements.</p>
+                    </div>
+                </div>
+
+                <div class="highlight-item">
+                    <div class="highlight-icon purple">02</div>
+                    <div>
+                        <h3>Communicate</h3>
+                        <p>Connect students and lecturers more easily.</p>
+                    </div>
+                </div>
+
+                <div class="highlight-item">
+                    <div class="highlight-icon green">03</div>
+                    <div>
+                        <h3>Stay Connected</h3>
+                        <p>Build a stronger university community.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section class="about section-padding" id="about">
+
+            <div class="section-container">
+
+                <div class="section-heading">
+                    <span class="section-label">ABOUT UNIBRIDGE</span>
+
+                    <h2>
+                        Bringing Your University
+                        <span>Closer Together.</span>
+                    </h2>
+
+                    <p>
+                        UniBridge is designed to improve communication
+                        between students, lecturers and university
+                        administration.
+                    </p>
+                </div>
+
+                <div class="about-content">
+
+                    <div class="about-text">
+                        <h3>Making University Communication Easier</h3>
+
+                        <p>
+                            Important university information should be
+                            accessible to everyone who needs it.
+                            UniBridge provides a central platform where
+                            members of the university community can
+                            access announcements and communicate more
+                            effectively.
+                        </p>
+
+                        <p>
+                            Our goal is to reduce communication delays,
+                            improve access to information and create
+                            a more connected learning environment.
+                        </p>
+
+                        <a href="#register" class="text-link">
+                            Join UniBridge <span>→</span>
+                        </a>
+                    </div>
+
+                    <div class="about-visual">
+                        <div class="about-main-card">
+                            <div class="about-symbol">U</div>
+                            <h3>One Connected Community</h3>
+                            <p>
+                                Students, lecturers and administration
+                                working together.
+                            </p>
+
+                            <div class="community-roles">
+                                <span>Students</span>
+                                <span>Lecturers</span>
+                                <span>Administration</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ANNOUNCEMENTS SECTION -->
+        <section class="announcements section-padding" id="announcements">
+
+            <div class="section-container">
+
+                <div class="section-heading">
+                    <span class="section-label">ANNOUNCEMENTS</span>
+
+                    <h2>
+                        Important Updates,
+                        <span>All in One Place.</span>
+                    </h2>
+
+                    <p>
+                        Stay informed about important university news,
+                        academic updates and upcoming activities.
+                    </p>
+                </div>
+
+                <div class="announcement-placeholder">
+
+                    <div class="announcement-symbol">📢</div>
+
+                    <h3>University Announcements</h3>
+
+                    <p>
+                        Important information and updates from your
+                        university will be available here.
+                    </p>
+
+                    <span class="coming-soon">Announcement updates</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MESSAGES SECTION -->
+        <section class="messages-section section-padding" id="messages">
+
+            <div class="section-container">
+
+                <div class="message-content">
+
+                    <div>
+                        <span class="section-label">MESSAGES</span>
+
+                        <h2>
+                            Communication
+                            <span>Without Barriers.</span>
+                        </h2>
+
+                        <p>
+                            UniBridge aims to make communication between
+                            students and lecturers easier. Connect with
+                            the people who support your academic journey.
+                        </p>
+
+                        <a href="/login/" class="primary-btn">
+                            Access Messages <span>→</span>
+                        </a>
+                    </div>
+
+                    <div class="message-illustration">
+                        <div class="chat-box chat-left">
+                            <span class="chat-avatar">S</span>
+                            <div>
+                                <strong>Student</strong>
+                                <p>Good morning, Lecturer!</p>
+                            </div>
+                        </div>
+
+                        <div class="chat-box chat-right">
+                            <span class="chat-avatar lecturer-avatar">L</span>
+                            <div>
+                                <strong>Lecturer</strong>
+                                <p>Good morning. How can I help?</p>
+                            </div>
+                        </div>
+
+                        <div class="chat-box chat-left">
+                            <span class="chat-avatar">S</span>
+                            <div>
+                                <strong>Student</strong>
+                                <p>Thank you for your response!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+<!-- REGISTRATION SECTION -->
+<section class="registration-section section-padding" id="register">
+
+    <div class="section-container">
+
+        <div class="section-heading">
+            <span class="section-label">JOIN UNIBRIDGE</span>
+
+            <h2>
+                Get Started With
+                <span>UniBridge.</span>
+            </h2>
+
+            <p>
+                Choose your role to create your university account.
+            </p>
+        </div>
+
+        <div class="registration-cards">
+
+            <!-- STUDENT REGISTRATION -->
+            <div class="registration-card">
+
+                <div class="registration-icon student-registration-icon">
+                    <span>🎓</span>
+                </div>
+
+                <h3>Student Registration</h3>
+
+                <p>
+                    Create your student account to access university
+                    announcements and communicate with lecturers.
+                </p>
+
+                <a href="/register/student/" class="registration-btn">
+                    Register as Student →
+                </a>
+
+            </div>
+
+
+            <!-- LECTURER REGISTRATION -->
+            <div class="registration-card">
+
+                <div class="registration-icon lecturer-registration-icon">
+                    <span>👨‍🏫</span>
+                </div>
+
+                <h3>Lecturer Registration</h3>
+
+                <p>
+                    Create your lecturer account to connect with students
+                    and share important university information.
+                </p>
+
+                <a href="/register/lecturer/" class="registration-btn">
+                    Register as Lecturer →
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+        <!-- CALL TO ACTION -->
+        <section class="cta-section">
+
+            <div class="cta-container">
+
+                <h2>Be Part of a More Connected University.</h2>
+
+                <p>
+                    Join UniBridge and experience a better way
+                    to stay informed and connected.
+                </p>
+
+                <a href="/register/" class="cta-button">
+                    Create Your Account <span>→</span>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <a href="#home" class="logo footer-logo">
+                    <span class="logo-icon">U</span>
+                    <span>UniBridge</span>
+                </a>
+
+                <p>
+                    Connecting students, lecturers and university
+                    administration through better communication.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#announcements">Announcements</a>
+                <a href="#messages">Messages</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Account</h4>
+                <a href="/login/">Login</a>
+                <a href="/register/">Register</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 UniBridge. All Rights Reserved.</p>
+            <p>Connecting Your University Community.</p>
+        </div>
+
+    </footer>
+
+
+    <script src="{% static 'myapp/js/script.js' %}"></script>
+
+</body>
+</html>

@@ -17,4 +17,6 @@ urlpatterns = [
         {'role': 'LECTURER'},
         name='lecturer_register'
     ),
+
+    
 ]
